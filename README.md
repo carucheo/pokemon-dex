@@ -1,4 +1,4 @@
-# Pokemon MVC Application
+# Pokemon Dex Application
 
 A modern Pokemon application built with Next.js, implementing the MVC pattern for clean architecture and maintainable code.
 
